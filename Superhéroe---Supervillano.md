@@ -4,9 +4,9 @@
 Personas con poderes o habilidades especiales.
 
 #### Atributos
-* alterego: Nombre de su alter ego.
-* nombre: Nombre real de la superhéroe o supervillano.
-* procedencia: Procedencia del superhéroe o supervillano.
+* **_alterego_**: Nombre de su alter ego.
+* **_nombre_**: Nombre real de la superhéroe o supervillano.
+* **_procedencia_**: Procedencia del superhéroe o supervillano.
 
 #### Ejemplos de este nodo
 | alterego     | nombre                      | procedencia |
