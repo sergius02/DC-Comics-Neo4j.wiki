@@ -1,4 +1,4 @@
-# Superhéroe / Supervillano
+# Superheroe / Supervillano
 
 #### Descripción del nodo
 Personas con poderes o habilidades especiales.
