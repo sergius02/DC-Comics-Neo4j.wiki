@@ -1,4 +1,4 @@
-# Equipos
+# Equipo
 
 #### Descripción del nodo
 Equipos de superhéroes o supervillanos.
