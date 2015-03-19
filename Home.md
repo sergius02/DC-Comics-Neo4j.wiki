@@ -14,5 +14,5 @@ El dominio de la aplicación trata sobre el mundo creado por DC Cómics, represe
  * [FAMILIAR_DE](https://github.com/sergius02/DC-Comics-Neo4j/wiki/FAMILIAR_DE)
 
 #### Creacion del grafo
-[En la pagina del wiki]() correspondiente podréis encontrar las consultas cypher para la creación de éste grafo
+[En la pagina del wiki](https://github.com/sergius02/DC-Comics-Neo4j/wiki/creacion-del-grafo) correspondiente podréis encontrar las consultas cypher para la creación de éste grafo
 
