@@ -3,9 +3,9 @@
 El dominio de la aplicación trata sobre el mundo creado por DC Cómics, representando las diferentes relaciones de sus personajes en un grafo
 
 * Nodos
- * [Superhéroe / Supervillano]()
- * [Persona]()
- * [Equipos]()
+ * [Superhéroe y Supervillano](https://github.com/sergius02/DC-Comics-Neo4j/wiki/Superh%C3%A9roe-y-Supervillano)
+ * [Persona](https://github.com/sergius02/DC-Comics-Neo4j/wiki/Persona)
+ * [Equipo](https://github.com/sergius02/DC-Comics-Neo4j/wiki/Equipos)
 
 * Relaciones
  * [LUCHO_CONTRA]()
